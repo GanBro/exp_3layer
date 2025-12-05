@@ -1,0 +1,114 @@
+
+[2024/7/24][deeprnn_v1][Epoch 0/200] [Average G loss: 0.005775] [Average Cycle_loss: 0.049451][mse: 378.462128][mae: 2540.516113],[ssim: 0.546837],[psnr: 33.926172]
+
+[2024/7/24][deeprnn_v1][Epoch 1/200] [Average G loss: 0.004921] [Average Cycle_loss: 0.047802][mse: 322.527649][mae: 2164.350586],[ssim: 0.670525],[psnr: 34.675715]
+
+[2024/7/24][deeprnn_v1][Epoch 2/200] [Average G loss: 0.004650] [Average Cycle_loss: 0.044215][mse: 304.743622][mae: 2245.985840],[ssim: 0.605868],[psnr: 34.194873]
+
+[2024/7/24][deeprnn_v1][Epoch 3/200] [Average G loss: 0.004245] [Average Cycle_loss: 0.043265][mse: 278.175781][mae: 1952.688477],[ssim: 0.701264],[psnr: 35.241856]
+
+[2024/7/25][deeprnn_v1][Epoch 4/200] [Average G loss: 0.004216] [Average Cycle_loss: 0.042983][mse: 276.290588][mae: 2080.483398],[ssim: 0.625516],[psnr: 34.632415]
+
+[2024/7/25][deeprnn_v1][Epoch 5/200] [Average G loss: 0.004144] [Average Cycle_loss: 0.042168][mse: 271.601135][mae: 1859.742554],[ssim: 0.716198],[psnr: 35.368454]
+
+[2024/7/25][deeprnn_v1][Epoch 6/200] [Average G loss: 0.004113] [Average Cycle_loss: 0.041749][mse: 269.529541][mae: 1843.420532],[ssim: 0.730069],[psnr: 35.531545]
+
+[2024/7/25][deeprnn_v1][Epoch 7/200] [Average G loss: 0.004015] [Average Cycle_loss: 0.040953][mse: 263.144867][mae: 1887.554565],[ssim: 0.704667],[psnr: 35.413347]
+
+[2024/7/25][deeprnn_v1][Epoch 8/200] [Average G loss: 0.004083] [Average Cycle_loss: 0.041931][mse: 267.601135][mae: 1870.897949],[ssim: 0.724671],[psnr: 35.421000]
+
+[2024/7/25][deeprnn_v1][Epoch 9/200] [Average G loss: 0.004086] [Average Cycle_loss: 0.041185][mse: 267.810364][mae: 1815.981567],[ssim: 0.734683],[psnr: 35.738072]
+
+[2024/7/25][deeprnn_v1][Epoch 10/200] [Average G loss: 0.003989] [Average Cycle_loss: 0.043347][mse: 261.413269][mae: 1811.373901],[ssim: 0.736127],[psnr: 35.633335]
+
+[2024/7/25][deeprnn_v1][Epoch 11/200] [Average G loss: 0.004006] [Average Cycle_loss: 0.039289][mse: 262.528046][mae: 1880.320923],[ssim: 0.713074],[psnr: 35.548316]
+
+[2024/7/25][deeprnn_v1][Epoch 12/200] [Average G loss: 0.003934] [Average Cycle_loss: 0.039451][mse: 257.798004][mae: 1797.866211],[ssim: 0.730868],[psnr: 35.765997]
+
+[2024/7/25][deeprnn_v1][Epoch 13/200] [Average G loss: 0.003978] [Average Cycle_loss: 0.039145][mse: 260.727875][mae: 1785.373413],[ssim: 0.740235],[psnr: 35.650754]
+
+[2024/7/25][deeprnn_v1][Epoch 14/200] [Average G loss: 0.003984] [Average Cycle_loss: 0.040241][mse: 261.081696][mae: 1827.746094],[ssim: 0.718897],[psnr: 35.705629]
+
+[2024/7/25][deeprnn_v1][Epoch 15/200] [Average G loss: 0.003990] [Average Cycle_loss: 0.040014][mse: 261.513458][mae: 1815.110962],[ssim: 0.732059],[psnr: 35.566781]
+
+[2024/7/25][deeprnn_v1][Epoch 16/200] [Average G loss: 0.004034] [Average Cycle_loss: 0.039638][mse: 264.381134][mae: 1795.511475],[ssim: 0.736790],[psnr: 35.806314]
+
+[2024/7/26][deeprnn_v1][Epoch 17/200] [Average G loss: 0.003985] [Average Cycle_loss: 0.038079][mse: 261.133240][mae: 1765.032593],[ssim: 0.745799],[psnr: 35.721013]
+
+[2024/7/26][deeprnn_v1][Epoch 18/200] [Average G loss: 0.004012] [Average Cycle_loss: 0.038407][mse: 262.938080][mae: 1765.097656],[ssim: 0.739875],[psnr: 35.943159]
+
+[2024/7/26][deeprnn_v1][Epoch 19/200] [Average G loss: 0.004046] [Average Cycle_loss: 0.037649][mse: 265.159607][mae: 1764.530762],[ssim: 0.737370],[psnr: 35.684586]
+
+[2024/7/26][deeprnn_v1][Epoch 20/200] [Average G loss: 0.004032] [Average Cycle_loss: 0.037682][mse: 264.227722][mae: 1886.770874],[ssim: 0.694909],[psnr: 35.474448]
+
+[2024/7/26][deeprnn_v1][Epoch 21/200] [Average G loss: 0.004049] [Average Cycle_loss: 0.036646][mse: 265.341431][mae: 1759.927002],[ssim: 0.748808],[psnr: 35.835995]
+
+[2024/7/26][deeprnn_v1][Epoch 22/200] [Average G loss: 0.004086] [Average Cycle_loss: 0.037400][mse: 267.801941][mae: 1783.234497],[ssim: 0.739377],[psnr: 35.831708]
+
+[2024/7/26][deeprnn_v1][Epoch 23/200] [Average G loss: 0.004068] [Average Cycle_loss: 0.039486][mse: 266.594604][mae: 1758.623047],[ssim: 0.750864],[psnr: 35.841019]
+
+[2024/7/26][deeprnn_v1][Epoch 24/200] [Average G loss: 0.004035] [Average Cycle_loss: 0.037712][mse: 264.460510][mae: 1784.875366],[ssim: 0.732705],[psnr: 35.915773]
+
+[2024/7/26][deeprnn_v1][Epoch 25/200] [Average G loss: 0.004085] [Average Cycle_loss: 0.037251][mse: 267.707214][mae: 1788.754150],[ssim: 0.740402],[psnr: 35.811803]
+
+[2024/7/26][deeprnn_v1][Epoch 26/200] [Average G loss: 0.004003] [Average Cycle_loss: 0.040309][mse: 262.319183][mae: 1732.029297],[ssim: 0.752004],[psnr: 35.998040]
+
+[2024/7/26][deeprnn_v1][Epoch 27/200] [Average G loss: 0.004187] [Average Cycle_loss: 0.037352][mse: 274.401489][mae: 1820.639160],[ssim: 0.735638],[psnr: 35.818357]
+
+[2024/7/26][deeprnn_v1][Epoch 28/200] [Average G loss: 0.004057] [Average Cycle_loss: 0.037117][mse: 265.871124][mae: 1785.254517],[ssim: 0.743740],[psnr: 35.838509]
+
+[2024/7/26][deeprnn_v1][Epoch 29/200] [Average G loss: 0.004101] [Average Cycle_loss: 0.036520][mse: 268.792450][mae: 1744.686401],[ssim: 0.756372],[psnr: 35.964323]
+
+[2024/7/27][deeprnn_v1][Epoch 30/200] [Average G loss: 0.004092] [Average Cycle_loss: 0.037444][mse: 268.179779][mae: 1784.295166],[ssim: 0.738587],[psnr: 35.962710]
+
+[2024/7/27][deeprnn_v1][Epoch 31/200] [Average G loss: 0.004071] [Average Cycle_loss: 0.036850][mse: 266.792114][mae: 1773.800293],[ssim: 0.741089],[psnr: 35.984704]
+
+[2024/7/27][deeprnn_v1][Epoch 32/200] [Average G loss: 0.004082] [Average Cycle_loss: 0.038134][mse: 267.501404][mae: 1784.983765],[ssim: 0.730227],[psnr: 35.937268]
+
+[2024/9/2][deeprnn_v1][Epoch 33/200] [Average G loss: 0.003702] [Average Cycle_loss: 0.040424][mse: 242.625000][mae: 1546.258423],[ssim: 0.753514],[psnr: 35.912962]
+
+[2024/9/2][deeprnn_v1][Epoch 33/200] [Average G loss: 0.003702] [Average Cycle_loss: 0.040424][mse: 242.625000][mae: 1546.258423],[ssim: 0.753514],[psnr: 35.912962]
+
+[2024/9/2][deeprnn_v1][Epoch 34/200] [Average G loss: 0.003627] [Average Cycle_loss: 0.041643][mse: 237.670990][mae: 1490.392700],[ssim: 0.767305],[psnr: 36.038095]
+
+[2024/9/2][deeprnn_v1][Epoch 35/200] [Average G loss: 0.003617] [Average Cycle_loss: 0.043091][mse: 237.072952][mae: 1499.411987],[ssim: 0.766557],[psnr: 35.984046]
+
+[2024/9/2][deeprnn_v1][Epoch 36/200] [Average G loss: 0.003626] [Average Cycle_loss: 0.042697][mse: 237.601181][mae: 1491.167603],[ssim: 0.769325],[psnr: 36.003122]
+
+[2024/9/2][deeprnn_v1][Epoch 33/200] [Average G loss: 0.004000] [Average Cycle_loss: 0.035350][mse: 262.111694][mae: 1759.143555],[ssim: 0.749967],[psnr: 35.893505]
+
+[2024/9/3][deeprnn_v1][Epoch 34/200] [Average G loss: 0.004061] [Average Cycle_loss: 0.035020][mse: 266.166473][mae: 1757.374390],[ssim: 0.749078],[psnr: 35.996060]
+
+[2024/9/3][deeprnn_v1][Epoch 35/200] [Average G loss: 0.004092] [Average Cycle_loss: 0.035053][mse: 268.175476][mae: 1753.442139],[ssim: 0.752468],[psnr: 35.994043]
+
+[2024/9/3][deeprnn_v1][Epoch 36/200] [Average G loss: 0.004093] [Average Cycle_loss: 0.035067][mse: 268.261658][mae: 1757.843628],[ssim: 0.750641],[psnr: 36.003982]
+
+[2024/9/3][deeprnn_v1][Epoch 37/200] [Average G loss: 0.004093] [Average Cycle_loss: 0.035066][mse: 268.252960][mae: 1757.331055],[ssim: 0.750785],[psnr: 36.005354]
+
+[2024/9/3][deeprnn_v1][Epoch 38/200] [Average G loss: 0.004094] [Average Cycle_loss: 0.035068][mse: 268.298889][mae: 1758.025269],[ssim: 0.750614],[psnr: 36.005316]
+
+[2024/9/3][deeprnn_v1][Epoch 39/200] [Average G loss: 0.004142] [Average Cycle_loss: 0.035716][mse: 271.418671][mae: 1794.140015],[ssim: 0.742968],[psnr: 35.923630]
+
+[2024/9/3][deeprnn_v1][Epoch 40/200] [Average G loss: 0.004085] [Average Cycle_loss: 0.035529][mse: 267.702789][mae: 1757.638184],[ssim: 0.750026],[psnr: 35.998553]
+
+[2024/9/3][deeprnn_v1][Epoch 41/200] [Average G loss: 0.004120] [Average Cycle_loss: 0.034769][mse: 269.999878][mae: 1752.388672],[ssim: 0.751909],[psnr: 36.047666]
+
+[2024/9/4][deeprnn_v1][Epoch 42/200] [Average G loss: 0.004149] [Average Cycle_loss: 0.034794][mse: 271.934052][mae: 1758.216309],[ssim: 0.751108],[psnr: 36.037502]
+
+[2024/9/4][deeprnn_v1][Epoch 43/200] [Average G loss: 0.004168] [Average Cycle_loss: 0.034746][mse: 273.168243][mae: 1760.986328],[ssim: 0.751556],[psnr: 36.027558]
+
+[2024/9/4][deeprnn_v1][Epoch 44/200] [Average G loss: 0.004172] [Average Cycle_loss: 0.034836][mse: 273.423645][mae: 1759.031860],[ssim: 0.752182],[psnr: 36.044290]
+
+[2024/9/4][deeprnn_v1][Epoch 45/200] [Average G loss: 0.004178] [Average Cycle_loss: 0.034835][mse: 273.781342][mae: 1760.717896],[ssim: 0.751909],[psnr: 36.039587]
+
+[2024/9/4][deeprnn_v1][Epoch 46/200] [Average G loss: 0.004177] [Average Cycle_loss: 0.034836][mse: 273.750000][mae: 1759.029907],[ssim: 0.752384],[psnr: 36.041381]
+
+[2024/9/4][deeprnn_v1][Epoch 47/200] [Average G loss: 0.004178] [Average Cycle_loss: 0.034841][mse: 273.807983][mae: 1760.260254],[ssim: 0.751914],[psnr: 36.042756]
+
+[2024/9/4][deeprnn_v1][Epoch 48/200] [Average G loss: 0.004178] [Average Cycle_loss: 0.034841][mse: 273.832794][mae: 1760.200073],[ssim: 0.751982],[psnr: 36.042014]
+
+[2024/9/4][deeprnn_v1][Epoch 49/200] [Average G loss: 0.004178] [Average Cycle_loss: 0.034841][mse: 273.822998][mae: 1759.498535],[ssim: 0.752179],[psnr: 36.042779]
+
+[2024/9/5][deeprnn_v1][Epoch 51/200] [Average G loss: 0.004275] [Average Cycle_loss: 0.037262][mse: 280.187439][mae: 1793.679688],[ssim: 0.747076],[psnr: 35.998876]
+
+[2024/9/5][deeprnn_v1][Epoch 52/200] [Average G loss: 0.004139] [Average Cycle_loss: 0.036208][mse: 271.267670][mae: 1758.640869],[ssim: 0.752922],[psnr: 35.973799]
